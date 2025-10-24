@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+input {
+	border: 1px solid gray;
+	border-radius: 0.5rem;
+	padding: 0.5rem;
+}
+
+button {
+	@apply cursor-pointer rounded-xl bg-blue-600 px-4 py-2 text-center text-white hover:bg-blue-800;
+}
